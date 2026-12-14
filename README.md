@@ -1,7 +1,7 @@
 # FLAME — Digital Menu & Website
 
 Premium, typography-driven digital menu for **FLAME Food & Catering** (Zgharta · Ehden — Almidan, Lebanon).
-It replaces the menu at <https://zgharta.github.io/Menu/>.
+Live at <https://akkary123.github.io/Flame.menu/>. It replaces the old menu at <https://zgharta.github.io/Menu/>.
 
 It is a static site in plain HTML, CSS and ES modules, with no build step and no dependencies. It is built mobile-first for QR-code use on phones and uses no food photography: the design is carried by type, spacing and one red accent.
 
@@ -15,9 +15,10 @@ Then open <http://localhost:5173>. You need a local server because ES modules do
 
 ## Deploy (GitHub Pages)
 
-The existing menu is hosted on GitHub Pages from the `zgharta/Menu` repository, so the deployment setup stays the same.
-Copy the contents of this folder into the root of that repository and push.
-`index.html` stays the entry point, so existing QR codes keep working.
+The site is published with GitHub Pages from the `main` branch (root folder) of <https://github.com/Akkary123/Flame.menu>.
+Commit and push to `main` and the live site updates within a minute or two.
+
+QR codes printed for the old address (`zgharta.github.io/Menu`) will keep showing the old menu until they are reprinted or that repository redirects here.
 
 ## Where to change things
 
