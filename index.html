@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>FLAME Food &amp; Catering — Menu | Zgharta &amp; Ehden</title>
+  <meta name="description" content="The FLAME digital menu: Norwegian salmon, signature burgers, sandwiches, platters, sides and drinks in Zgharta and Ehden (Almidan), Lebanon. Build your order and send it on WhatsApp." />
+  <meta name="theme-color" content="#090909" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="canonical" href="https://zgharta.github.io/Menu/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FLAME Food &amp; Catering" />
+  <meta property="og:title" content="FLAME — Born in Fire. Built for Flavor." />
+  <meta property="og:description" content="The FLAME menu. Zgharta &amp; Ehden, Lebanon. Order on WhatsApp." />
+  <meta property="og:url" content="https://zgharta.github.io/Menu/" />
+  <meta property="og:image" content="https://zgharta.github.io/Menu/assets/brand/flame-logo.webp" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/brand/flame-logo.webp" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "FLAME Food & Catering",
+    "servesCuisine": ["Grill", "Burgers", "Sandwiches", "Seafood"],
+    "priceRange": "$",
+    "url": "https://zgharta.github.io/Menu/",
+    "hasMenu": "https://zgharta.github.io/Menu/#menu",
+    "sameAs": ["https://www.instagram.com/flame_foodandcatering/"],
+    "department": [
+      { "@type": "Restaurant", "name": "FLAME — Zgharta", "telephone": "+961 76 013 667", "address": { "@type": "PostalAddress", "addressLocality": "Zgharta", "addressCountry": "LB" } },
+      { "@type": "Restaurant", "name": "FLAME — Ehden (Almidan)", "telephone": "+961 78 948 448", "address": { "@type": "PostalAddress", "addressLocality": "Ehden", "addressCountry": "LB" } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#menu">Skip to the menu</a>
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="top" data-top>
+    <a class="top__brand" href="#top" aria-label="FLAME — back to top">
+      <img src="assets/brand/flame-logo-alpha.webp" alt="" width="560" height="565" />
+    </a>
+    <nav class="top__links" aria-label="Primary">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#catering">Catering</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="top__actions">
+      <button class="cart-btn" type="button" data-open-cart aria-label="Open your order, 0 items">
+        <span class="cart-btn__label">Order</span>
+        <span class="cart-btn__count" data-cart-count>0</span>
+      </button>
+      <button class="burger" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav" data-burger>
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mnav" id="mobile-nav" hidden data-mnav>
+    <nav aria-label="Mobile">
+      <a href="#menu"><small>01</small>Menu</a>
+      <a href="#about"><small>02</small>About</a>
+      <a href="#catering"><small>03</small>Catering</a>
+      <a href="#contact"><small>04</small>Contact</a>
+    </nav>
+    <div class="mnav__foot">
+      <a href="https://www.instagram.com/flame_foodandcatering/" target="_blank" rel="noopener">@flame_foodandcatering</a>
+      <span>Zgharta · Ehden — Almidan</span>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ============ INTRO (compact) ============ -->
+    <section class="intro" aria-labelledby="intro-title">
+      <p class="intro__meta"><span class="dot" aria-hidden="true"></span>Zgharta · Ehden — Almidan</p>
+      <h1 class="intro__brand" id="intro-title">
+        <span class="intro__flame" aria-label="FLAME"><span aria-hidden="true">F</span><span aria-hidden="true">L</span><span aria-hidden="true">A</span><span aria-hidden="true">M</span><span aria-hidden="true">E</span></span>
+        <span class="intro__sub">Food &amp; Catering</span>
+      </h1>
+      <p class="intro__tag">
+        <span class="intro__line"><span>Born in fire.</span></span>
+        <span class="intro__line intro__line--serif"><span>Built for flavor.</span></span>
+      </p>
+      <div class="intro__foot">
+        <p class="intro__lede">Discover the taste of fire, freshness, and flavor. Build your order and send it straight to us on WhatsApp.</p>
+        <a class="btn btn--fire intro__cta" href="#menu"><span>Explore menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+      </div>
+      <ol class="index" aria-label="Menu contents" data-index></ol>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu" id="menu" aria-label="Menu">
+      <nav class="cats" aria-label="Menu categories" data-cats>
+        <div class="cats__track" data-cats-track></div>
+      </nav>
+
+      <div class="menu__layout">
+        <aside class="side" aria-label="Menu sidebar">
+          <div class="side__inner">
+            <p class="side__label">The Menu</p>
+            <nav aria-label="Menu categories" data-side-nav></nav>
+          </div>
+        </aside>
+
+        <div class="menu__main">
+          <section class="sigs" id="cat-signatures" data-coll="signatures" aria-labelledby="t-signatures">
+            <header class="sigs__head">
+              <p class="eyebrow">Flame Signatures</p>
+              <h2 class="sigs__title" id="t-signatures">The ones people <em>come back for.</em></h2>
+            </header>
+            <ol class="sigs__list" data-signatures></ol>
+          </section>
+          <div data-menu>
+            <noscript><p class="noscript">Please enable JavaScript to view the menu.</p></noscript>
+          </div>
+        </div>
+
+        <aside class="panel" aria-label="Your order summary" data-panel></aside>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about block" id="about" aria-labelledby="about-title">
+      <p class="eyebrow reveal">About FLAME</p>
+      <h2 class="statement reveal" id="about-title">Everything starts with <em>the fire.</em> The grill sets the rhythm of our kitchen — from Norwegian salmon to the burgers, sandwiches and platters people in Zgharta and Ehden come back for.</h2>
+      <ol class="pillars">
+        <li class="reveal"><span>01</span><h3>Fire</h3><p>Heat is our most important ingredient.</p></li>
+        <li class="reveal"><span>02</span><h3>Freshness</h3><p>Prepared to order, packed with care.</p></li>
+        <li class="reveal"><span>03</span><h3>Flavor</h3><p>Bold, honest food — generous enough to share.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ CATERING ============ -->
+    <section class="catering block" id="catering" aria-labelledby="catering-title">
+      <p class="eyebrow reveal">Catering &amp; Events</p>
+      <h2 class="display reveal" id="catering-title">Bring the fire <em>to your table.</em></h2>
+      <p class="lede reveal">Family gatherings, celebrations, office lunches — FLAME prepares for the whole room.</p>
+      <ul class="catering__list reveal">
+        <li><span>Whole grilled salmon filets</span><em>made to share</em></li>
+        <li><span>Platters</span><em>chicken · crispy · salmon</em></li>
+        <li><span>Burgers &amp; sandwiches</span><em>for groups</em></li>
+      </ul>
+      <div class="catering__ctas reveal">
+        <a class="btn btn--fire" data-catering-wa href="#contact"><span>Plan your event</span></a>
+        <a class="btn btn--ghost" href="#contact"><span>Call us</span></a>
+      </div>
+    </section>
+
+    <!-- ============ FOLLOW ============ -->
+    <a class="follow" href="https://www.instagram.com/flame_foodandcatering/" target="_blank" rel="noopener" aria-label="Follow FLAME on Instagram: @flame_foodandcatering">
+      <span class="follow__label">Follow the flame</span>
+      <span class="follow__band" aria-hidden="true">
+        <span class="follow__track">
+          <span>@flame_foodandcatering</span><i></i><span>@flame_foodandcatering</span><i></i>
+          <span>@flame_foodandcatering</span><i></i><span>@flame_foodandcatering</span><i></i>
+        </span>
+      </span>
+    </a>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact block" id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow reveal">Contact &amp; Location</p>
+      <h2 class="display reveal" id="contact-title">Two kitchens. <em>One fire.</em></h2>
+      <div class="branches" data-branches></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__brand">
+      <img src="assets/brand/flame-logo-alpha.webp" alt="FLAME Food &amp; Catering" width="560" height="565" loading="lazy" />
+      <p>Born in fire.<br /><em>Built for flavor.</em></p>
+    </div>
+    <nav class="foot__nav" aria-label="Footer">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#catering">Catering</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.instagram.com/flame_foodandcatering/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <div class="foot__fine">
+      <p>Prices in US dollars. Ask our team about ingredients and allergens.</p>
+      <p>© <span data-year></span> FLAME Food &amp; Catering · Zgharta · Ehden — Almidan, Lebanon</p>
+    </div>
+  </footer>
+
+  <!-- ============ MOBILE ORDER BAR ============ -->
+  <button class="orderbar" type="button" data-open-cart data-orderbar hidden>
+    <span class="orderbar__count" data-cart-count>0</span>
+    <span class="orderbar__label">View order</span>
+    <span class="orderbar__total" data-cart-total>$0.00</span>
+  </button>
+
+  <!-- ============ PRODUCT SHEET ============ -->
+  <div class="sheet" data-sheet hidden>
+    <div class="sheet__scrim" data-close-sheet></div>
+    <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title" tabindex="-1">
+      <div class="sheet__grip" aria-hidden="true"></div>
+      <button class="icon-btn sheet__close" type="button" data-close-sheet aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8"/></svg>
+      </button>
+      <div class="sheet__content" data-sheet-content></div>
+    </div>
+  </div>
+
+  <!-- ============ CART DRAWER ============ -->
+  <div class="drawer" data-drawer hidden>
+    <div class="drawer__scrim" data-close-cart></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+      <div class="sheet__grip" aria-hidden="true"></div>
+      <header class="drawer__head">
+        <div>
+          <p class="eyebrow">Your order</p>
+          <h2 id="cart-title" class="drawer__title">Review &amp; send</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-cart aria-label="Close your order">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+      </header>
+      <div class="drawer__body" data-cart-body></div>
+      <footer class="drawer__foot" data-cart-foot></footer>
+    </aside>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
